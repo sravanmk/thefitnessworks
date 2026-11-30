@@ -2,6 +2,8 @@
 
 A responsive marketing website for **The Fitness Works**, a corporate fitness and workplace wellness service for law firms. Built from scratch with plain HTML, CSS and JavaScript, with no frameworks or build step.
 
+**Live demo:** https://sravanmk.github.io/thefitnessworks/
+
 ## Highlights
 
 - **Full landing page:** hero, trust bar, services, approach, testimonials, blog previews and a contact form
